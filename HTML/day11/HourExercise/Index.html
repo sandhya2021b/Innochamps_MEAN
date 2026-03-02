@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device.width, initial-scale=1.0">
+    <title>Document</title>   
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+    <div class="container">
+        <h2>Employee Attendance & Salary Calculator</h2>
+        <input type="text" id="empName" placeholder="Employee Name">
+        <input type="number" id="empId" placeholder="EmployeeId">
+        <input type="number" id="dailySalary" placeholder="Daily Salary">
+        <input type="number" id="workingDays" placeholder="Number of Working Days (out of 30)">
+        
+        
+        <button onclick="addEmployee()">Add Employee</button>
+
+        <table id="employeeTable">
+            <thead>
+                <tr>
+                    <th>Employee ID</th>
+                    <th>Employee Name</th>
+                    <th>Working Days</th>
+                    <th>Total Salary</th>
+                    <th>status</th>
+                </tr>
+            </thead>
+            <tbody>               
+            </tbody>
+        </table>
+    </div>
+
+    <div id="totalEmployees">Total Employees: 0</div>
+
+</body>
+<script src="index.js"></script>
+</html>

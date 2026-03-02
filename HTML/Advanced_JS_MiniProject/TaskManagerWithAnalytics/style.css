@@ -1,0 +1,4 @@
+ body { font-family: Arial; margin: 20px; }
+.task { border: 1px solid #ccc; padding: 10px; margin: 5px 0; }
+.completed { background: #d4edda; }
+.pending { background: #f8d7da; }

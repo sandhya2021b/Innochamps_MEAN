@@ -1,0 +1,51 @@
+body{
+    background-color: red;
+}
+
+.media{
+    display: flex;
+}
+.media div{
+    height: 200px;
+    width: 22%; /*200px;*/
+    background-color: aliceblue;
+    margin: 10px;
+    border-radius: 8px;
+    text-align: center;
+    line-height: 200px;
+}
+
+/*Tablet*/
+@media (max-width: 850px) {
+    
+    body{
+        background-color: green;
+    }
+
+    .media{
+        display:grid;
+        grid-template-columns: repeat(2,45%);
+        grid-template-rows: repeat(2,45%);
+        gap: 5px;
+    }
+    .media div{
+        width: 100%
+    }
+}
+
+/*mobile*/
+@media (max-width: 600px) {
+    
+    body{
+        background-color: blue;
+    }
+
+    .media{
+        display:flex;
+        flex-direction: column;
+    }
+
+    .media div{
+        width: 100%
+    }
+}

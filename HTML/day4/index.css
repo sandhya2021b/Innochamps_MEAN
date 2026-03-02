@@ -1,0 +1,115 @@
+body{
+    margin: 0;
+}
+.header{
+    border: 1px solid red;
+    height: 60px;
+    background-color: white;
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+}
+.header img{
+    background-color: white;
+}
+.header div input{
+    width: 450px;
+    background-color: white;
+    border: none;
+}
+.search{
+    border: 1px solid grey;
+    padding: 5px;
+    font-size: 14px;
+    height: 25px;
+    border-radius: 5px;
+}
+.search input{
+    background-color: lightgray;
+}
+.header button{
+    width: 105px;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    padding-top: 10px;
+    border-radius: 8px;
+}
+.login{
+    width: 105px;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    padding-top: 10px;
+    border-radius: 8px;
+}
+.cart{
+    background-color: white;
+    margin-top: 10px;
+}
+.seller{
+    background-color: white;
+    margin-top: 10px;
+}
+.item-header{
+    border: 1px solid blue;
+    height: 130px;
+    margin: 15px;
+    background-color: white;
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+}
+.carousel{
+    border: 1px solid black;
+    height: 185px;
+    margin: 15px;
+    background-color: white;
+}
+.fashions{
+    border: 1 px solid black;
+    background-color: rgb(226, 226, 226);
+    margin: 15px;
+    padding: 20px 25px;
+    display: flex;
+}
+.fashions-divs{
+    width: 32%;
+    margin-right:25px;
+    background-color: white;
+}
+.fashions-divs h3{
+    margin-left: 25px;
+}
+.layout-grid{
+    display: grid;
+    grid-template-columns: repeat(2,45%);
+    grid-template-rows: repeat(2,45%);
+    gap: 5%;
+    padding:20px;
+}
+.layout-grid div img{
+    height: 150px;
+    width: 150px;
+    margin-bottom: 20px;
+}
+.layout-grid div{
+    border: 1px solid black;
+    border-radius: 8px;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+.layout-grid div p{
+    margin:0;
+    margin-bottom: 10px;
+    margin-top: 20px;
+}
+.layout-grid div h4{
+    margin: 0;
+    margin-bottom: 20px;
+}
